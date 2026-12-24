@@ -1,7 +1,7 @@
 package com.example;
 
 /**
- * This is a class.
+ * This is test a class.
  */
 public class Greeter {
 
